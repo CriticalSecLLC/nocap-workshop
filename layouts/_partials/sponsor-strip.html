@@ -1,15 +1,14 @@
-{{- /* "Made possible by" strip for the landing page, inside the hero so it sits above the fold. Real sponsors (logos sized by tier, Founding largest) come first within each tier, followed by a dashed placeholder for every open slot of a capped tier and six for each unlimited paid tier above Community (fewer as that tier fills, never fewer than one), so prospective sponsors can see where their logo will go. Data: data/sponsors.yaml. */ -}}
+{{- /* "Made possible by" strip for the landing page, inside the hero so it sits above the fold. Real sponsors (logos sized by tier, Founding largest) are listed tier by tier, with a break between tiers that have sponsors. Empty tiers and open slots are not shown. Data: data/sponsors.yaml. */ -}}
 <div class="sponsor-strip" aria-label="Sponsors">
     <p class="eyebrow">Made possible by</p>
     <ul class="strip-logos">
+      {{ $shown := false }}
       {{ range $i, $t := hugo.Data.sponsors }}
-      {{ if lt $i 3 }}
-      {{ if gt $i 0 }}<li class="strip-break" aria-hidden="true"></li>{{ end }}
+      {{ if and (lt $i 3) $t.sponsors }}
+      {{ if $shown }}<li class="strip-break" aria-hidden="true"></li>{{ end }}{{ $shown = true }}
       {{ range $t.sponsors }}
       <li class="t{{ $i }}"><a href="{{ .url }}">{{ $s := . }}{{ with .logo }}{{ with resources.Get . }}<img src="{{ .RelPermalink }}" alt="{{ $s.name }}">{{ end }}{{ else }}{{ .name }}{{ end }}</a></li>
       {{ end }}
-      {{ $open := sub 6 (len $t.sponsors) }}{{ if lt $open 1 }}{{ $open = 1 }}{{ end }}{{ if $t.slots }}{{ $open = sub $t.slots (len $t.sponsors) }}{{ end }}
-      {{ range seq $open }}<li class="strip-slot t{{ $i }}" aria-hidden="true">{{ $t.tier }}</li>{{ end }}
       {{ end }}
       {{ end }}
     </ul>
