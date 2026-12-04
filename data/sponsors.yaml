@@ -30,7 +30,10 @@
     - Mention in the announcement emails
     - Logo in every recording
     - Name in the description of every recording
-  sponsors: []
+  sponsors:
+    - name: "Okta"
+      url: "https://www.okta.com/"
+      logo: "images/sponsors/okta.svg"
 - tier: Silver
   price: 2500
   summary: On screen and on the site.
