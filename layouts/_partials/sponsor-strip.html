@@ -4,7 +4,7 @@
     <ul class="strip-logos">
       {{ range $i, $t := hugo.Data.sponsors }}
       {{ range $t.sponsors }}
-      <li class="t{{ $i }}"><a href="{{ .url }}">{{ $s := . }}{{ with .logo }}{{ with resources.Get . }}<img src="{{ .RelPermalink }}" alt="{{ $s.name }}">{{ end }}{{ else }}{{ .name }}{{ end }}</a></li>
+      <li class="t{{ $i }}"><a href="{{ .url }}">{{ $s := . }}{{ with .logo }}{{ with resources.Get . | fingerprint }}<img src="{{ .RelPermalink }}" alt="{{ $s.name }}">{{ end }}{{ else }}{{ .name }}{{ end }}</a></li>
       {{ end }}
       {{ end }}
     </ul>
