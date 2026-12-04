@@ -2,7 +2,8 @@
 title: Companies Across the FedRAMP Ecosystem Unite Against AI-Driven Attacks as New Vulnerability Rules Take Effect
 description: Chainguard, Okta, Schellman and REM5 back the No-CAP Workshop, three free days of practitioner-led sessions on FedRAMP's new vulnerability rules, January 19–21, 2027.
 date: 2026-12-04T17:00:00-05:00
-url: /news/no-cap-workshop-launch/
+url: /news/december-release/
+aliases: [/news/no-cap-workshop-launch/]
 ---
 *Chainguard, Okta, Schellman and REM5 back the No-CAP Workshop: three days of in-depth, practitioner-led sessions - made freely available for the benefit of all, January 19–21, 2027*
 
