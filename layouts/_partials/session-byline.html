@@ -1,0 +1,3 @@
+{{- /* Context: a session page. "Led by ..." from its leads in data/leads.yaml, or, for a lead not yet listed there, from its `presenter` front matter (plain text, e.g. "Chuck Freedman, Chainguard"). */ -}}
+{{- $people := partial "session-people.html" .Params.leads -}}
+{{- if $people }}{{ $people }}{{ else }}{{ with .Params.presenter }}Led by {{ . }}{{ end }}{{ end -}}
