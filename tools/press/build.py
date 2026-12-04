@@ -5,8 +5,8 @@
     python3 tools/press/build.py
 
 Re-run it whenever data/sponsors.yaml or the taglines change. "Made possible by"
-images show only Founding, Gold and Silver sponsors; every sponsor, Community
-included, gets a single "We're sponsoring" set of their own.
+images show every sponsor, all tiers, in tier order (as the landing-page strip
+does); every sponsor also gets a single "We're sponsoring" set of their own.
 """
 import html, os, re, shutil, subprocess, sys, tempfile
 
@@ -76,7 +76,7 @@ body{background:#f6f4ef;color:#1f2630;position:relative;
 .foot .d{font-size:%(ft)dpx;font-weight:700;color:#1f2630}
 .foot .u{font-size:%(f2)dpx;font-weight:500;color:#4a86a1}
 .foot.row{flex-direction:row;justify-content:space-between;align-items:baseline}
-.big{display:block;height:%(bh)dpx;max-width:%(bw)dpx;width:auto;margin-top:%(ebm)dpx}
+.big{display:block;align-self:flex-start;height:%(bh)dpx;max-width:%(bw)dpx;width:auto;object-fit:contain;object-position:left center;margin-top:%(ebm)dpx}
 """
 
 # Per size: W, H, grid, padding, mark px, dash px, mid padding, eyebrow px, eyebrow margin,
@@ -127,7 +127,7 @@ def main():
     if not os.path.exists(CHROME):
         sys.exit("Google Chrome not found at " + CHROME)
     tiers = sponsors()
-    rollup = [s for t in tiers if t["tier"] in ("Founding", "Gold", "Silver") for s in t["sponsors"]]
+    rollup = [s for t in tiers for s in t["sponsors"]]
     shutil.rmtree(OUT, ignore_errors=True)
     os.makedirs(OUT)
     sets, tmp = [], tempfile.mkdtemp()
@@ -147,7 +147,7 @@ def main():
             made.append(make("made-possible-by", t, slug(t), tag=t, rollup=rollup))
     sets.append(("Plain", "The tagline, the dates, and the URL.", plain))
     if made:
-        sets.append(("Made Possible By", "The same, with the Founding, Gold and Silver sponsors' logos.", made))
+        sets.append(("Made Possible By", "The same, with every sponsor's logo.", made))
     spons = [make("sponsor", s["name"], slug(s["name"]), sponsor=s) for t in tiers for s in t["sponsors"]]
     if spons:
         sets.append(("We're Sponsoring", "One for each sponsor to post.", spons))

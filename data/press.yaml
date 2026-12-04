@@ -52,7 +52,7 @@ sets:
           - {label: "Square", size: "1080x1080", path: "/press/img/plain-shared-pain-is-lessened-1080x1080.png"}
           - {label: "Email banner", size: "600x200", path: "/press/img/plain-shared-pain-is-lessened-600x200.png"}
   - title: "Made Possible By"
-    description: "The same, with the Founding, Gold and Silver sponsors' logos."
+    description: "The same, with every sponsor's logo."
     items:
       - title: "Compete on features. Collaborate on security."
         files:
@@ -111,6 +111,18 @@ sets:
           - {label: "X and link previews", size: "1600x900", path: "/press/img/sponsor-chainguard-1600x900.png"}
           - {label: "Square", size: "1080x1080", path: "/press/img/sponsor-chainguard-1080x1080.png"}
           - {label: "Email banner", size: "600x200", path: "/press/img/sponsor-chainguard-600x200.png"}
+      - title: "Okta"
+        files:
+          - {label: "LinkedIn", size: "1200x627", path: "/press/img/sponsor-okta-1200x627.png"}
+          - {label: "X and link previews", size: "1600x900", path: "/press/img/sponsor-okta-1600x900.png"}
+          - {label: "Square", size: "1080x1080", path: "/press/img/sponsor-okta-1080x1080.png"}
+          - {label: "Email banner", size: "600x200", path: "/press/img/sponsor-okta-600x200.png"}
+      - title: "Schellman"
+        files:
+          - {label: "LinkedIn", size: "1200x627", path: "/press/img/sponsor-schellman-1200x627.png"}
+          - {label: "X and link previews", size: "1600x900", path: "/press/img/sponsor-schellman-1600x900.png"}
+          - {label: "Square", size: "1080x1080", path: "/press/img/sponsor-schellman-1080x1080.png"}
+          - {label: "Email banner", size: "600x200", path: "/press/img/sponsor-schellman-600x200.png"}
       - title: "REM5"
         files:
           - {label: "LinkedIn", size: "1200x627", path: "/press/img/sponsor-rem5-1200x627.png"}
