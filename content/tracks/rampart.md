@@ -1,6 +1,6 @@
 ---
 title: Rampart Track
-link: https://rampart-strategy.com
+link: https://criticalsec.com
 description: A three-day, hands-on track that stands up a self-hosted FedRAMP VDR management system and takes it from data collection to reporting.
 ---
 **Placeholder.** Rampart is the organizer's founding track and is listed here as a placeholder. The [Steering Committee](/steering/) is assessing it like every track.
