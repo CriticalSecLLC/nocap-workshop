@@ -1,14 +1,10 @@
-{{- /* "Made possible by" strip for the landing page, inside the hero so it sits above the fold. Real sponsors (logos sized by tier, Founding largest) are listed tier by tier, with a break between tiers that have sponsors. Empty tiers and open slots are not shown. Data: data/sponsors.yaml. */ -}}
+{{- /* "Made possible by" strip for the landing page, inside the hero so it sits above the fold. Every sponsor with a logo, all tiers, in one row in tier order (Founding first and largest). Empty tiers and open slots are not shown. Data: data/sponsors.yaml. */ -}}
 <div class="sponsor-strip" aria-label="Sponsors">
     <p class="eyebrow">Made possible by</p>
     <ul class="strip-logos">
-      {{ $shown := false }}
       {{ range $i, $t := hugo.Data.sponsors }}
-      {{ if and (lt $i 3) $t.sponsors }}
-      {{ if $shown }}<li class="strip-break" aria-hidden="true"></li>{{ end }}{{ $shown = true }}
       {{ range $t.sponsors }}
       <li class="t{{ $i }}"><a href="{{ .url }}">{{ $s := . }}{{ with .logo }}{{ with resources.Get . }}<img src="{{ .RelPermalink }}" alt="{{ $s.name }}">{{ end }}{{ else }}{{ .name }}{{ end }}</a></li>
-      {{ end }}
       {{ end }}
       {{ end }}
     </ul>
