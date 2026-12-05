@@ -54,5 +54,8 @@
       logo: "images/sponsors/schellman.svg"
     - name: "REM5"
       url: "https://www.rem5.com/"
-      # Community is name-only; REM5 and Schellman logos are courtesy exceptions George approved.
+      # Community is name-only; REM5, Schellman and Stratus Cyber logos are courtesy exceptions George approved.
       logo: "images/sponsors/rem5.svg"
+    - name: "Stratus Cyber"
+      url: "https://stratuscyber.com/"
+      logo: "images/sponsors/stratus-cyber.svg"
