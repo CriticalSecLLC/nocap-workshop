@@ -1,11 +1,11 @@
 ---
 title: Companies Across the FedRAMP Ecosystem Unite Against AI-Driven Attacks as New Vulnerability Rules Take Effect
-description: Chainguard, Okta, Schellman and REM5 back the No-CAP Workshop, three free days of practitioner-led sessions on FedRAMP's new vulnerability rules, January 19–21, 2027.
+description: Chainguard, Okta, Schellman, REM5 and Stratus Cyber back the No-CAP Workshop, three free days of practitioner-led sessions on FedRAMP's new vulnerability rules, January 19–21, 2027.
 date: 2026-12-04T17:00:00-05:00
 url: /news/december-release/
 aliases: [/news/no-cap-workshop-launch/]
 ---
-*Chainguard, Okta, Schellman and REM5 back the No-CAP Workshop: three days of in-depth, practitioner-led sessions - made freely available for the benefit of all, January 19–21, 2027*
+*Chainguard, Okta, Schellman, REM5 and Stratus Cyber back the No-CAP Workshop: three days of in-depth, practitioner-led sessions - made freely available for the benefit of all, January 19–21, 2027*
 
 **WASHINGTON, December 4, 2026.** FedRAMP's new vulnerability detection and response rules take effect on December 7. In response, companies from across the FedRAMP ecosystem have come together to back a set of technical, practitioner-led workshops to secure the more than 550 FedRAMP Certified cloud services on the FedRAMP Marketplace. The No-CAP Workshop runs online January 19–21, 2027. It is free and open to the nationwide FedRAMP community.
 
@@ -41,7 +41,7 @@ The workshop is free, with no registration required, so anyone in the FedRAMP co
 
 "AI is driving down the cost of finding and exploiting vulnerabilities, just as FedRAMP's new rules raise the bar for how teams address them," said Chuck Freedman, Head of Developer Relations at Chainguard. "We already have tools that can help teams decide what to fix first, and document how they respond. Time recovered from triage and reporting can now be spent innovating."
 
-The workshop is supported by Founding Sponsor Chainguard, Gold Sponsor Okta, and Community Sponsors Schellman and REM5. [Sponsorships](/sponsors/) remain open through December 31, and [session proposals](/propose/) through January 8.
+The workshop is supported by Founding Sponsor Chainguard, Gold Sponsor Okta, and Community Sponsors Schellman, REM5 and Stratus Cyber. [Sponsorships](/sponsors/) remain open through December 31, and [session proposals](/propose/) through January 8.
 
 The No-CAP Workshop is independent. It is not affiliated with, sponsored by or endorsed by FedRAMP, GSA or any government agency.
 
