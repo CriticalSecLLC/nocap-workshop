@@ -129,3 +129,9 @@ sets:
           - {label: "X and link previews", size: "1600x900", path: "/press/img/sponsor-rem5-1600x900.png"}
           - {label: "Square", size: "1080x1080", path: "/press/img/sponsor-rem5-1080x1080.png"}
           - {label: "Email banner", size: "600x200", path: "/press/img/sponsor-rem5-600x200.png"}
+      - title: "Stratus Cyber"
+        files:
+          - {label: "LinkedIn", size: "1200x627", path: "/press/img/sponsor-stratus-cyber-1200x627.png"}
+          - {label: "X and link previews", size: "1600x900", path: "/press/img/sponsor-stratus-cyber-1600x900.png"}
+          - {label: "Square", size: "1080x1080", path: "/press/img/sponsor-stratus-cyber-1080x1080.png"}
+          - {label: "Email banner", size: "600x200", path: "/press/img/sponsor-stratus-cyber-600x200.png"}
