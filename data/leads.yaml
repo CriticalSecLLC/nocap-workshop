@@ -62,21 +62,21 @@
     openly to support community scrutiny, reuse, and improvement.
 - id: aidan-fratcher
   name: Aidan Fratcher
-  org: Infusion Points
+  org: InfusionPoints
   org_url: https://infusionpoints.com
   photo: img/aidan-fratcher.jpg
   bio: >-
-    Aidan Fratcher is with Infusion Points. He will co-lead the Day 3 20x session at the No-CAP Workshop with Jason Redding.
+    Aidan Fratcher is with InfusionPoints. He will co-lead the Day 3 20x session at the No-CAP Workshop with Jason Redding.
 - id: tanner-bailey
   name: Tanner Bailey
-  org: Infusion Points
+  org: InfusionPoints
   org_url: https://infusionpoints.com
   photo: img/tanner-bailey.jpg
   bio: >-
-    Tanner Bailey is with Infusion Points. He will co-lead the Day 2 VDR Evaluation session at the No-CAP Workshop with Alex Erhardt and Chad Spears.
+    Tanner Bailey is with InfusionPoints. He will co-lead the Day 2 VDR Evaluation session at the No-CAP Workshop with Alex Erhardt and Chad Spears.
 - id: jason-shropshire
   name: Jason Shropshire
-  org: Infusion Points
+  org: InfusionPoints
   org_url: https://infusionpoints.com
   listing_only: true
   booking: https://outlook.office.com/bookwithme/user/1a9a28c220834550bb2bc9e547a2e054@infusionpoints.com?anonymous&ep=bwmEmailSignature
@@ -94,22 +94,22 @@
     Ajay Chandhok is CEO of Stratus Cyber, a North Bethesda, MD company founded in 2016. Ajay's team took Stratus GRC-ITSM through the FedRAMP 20x pilot, and it is now FedRAMP 20x Class C Certified. 6 organizations run their programs on Stratus GRC-ITSM; 3 of the 6 build for FedRAMP 20x natively.
 - id: alex-erhardt
   name: Alex Erhardt
-  org: Infusion Points
+  org: InfusionPoints
   org_url: https://infusionpoints.com
   photo: img/silhouette.svg
   bio: >-
-    Alex Erhardt is with Infusion Points and will co-lead the Day 2 VDR Evaluation session at the No-CAP Workshop with Tanner Bailey and Chad Spears.
+    Alex Erhardt is with InfusionPoints and will co-lead the Day 2 VDR Evaluation session at the No-CAP Workshop with Tanner Bailey and Chad Spears.
 - id: chad-spears
   name: Chad Spears
-  org: Infusion Points
+  org: InfusionPoints
   org_url: https://infusionpoints.com
   photo: img/silhouette.svg
   bio: >-
-    Chad Spears is with Infusion Points and will co-lead the Day 2 VDR Evaluation session at the No-CAP Workshop with Tanner Bailey and Alex Erhardt.
+    Chad Spears is with InfusionPoints and will co-lead the Day 2 VDR Evaluation session at the No-CAP Workshop with Tanner Bailey and Alex Erhardt.
 - id: jason-redding
   name: Jason Redding
-  org: Infusion Points
+  org: InfusionPoints
   org_url: https://infusionpoints.com
   photo: img/silhouette.svg
   bio: >-
-    Jason Redding is with Infusion Points and will co-lead the Day 3 20x session at the No-CAP Workshop with Aidan Fratcher.
+    Jason Redding is with InfusionPoints and will co-lead the Day 3 20x session at the No-CAP Workshop with Aidan Fratcher.
