@@ -117,6 +117,12 @@ sets:
           - {label: "X and link previews", size: "1600x900", path: "/press/img/sponsor-okta-1600x900.png"}
           - {label: "Square", size: "1080x1080", path: "/press/img/sponsor-okta-1080x1080.png"}
           - {label: "Email banner", size: "600x200", path: "/press/img/sponsor-okta-600x200.png"}
+      - title: "InfusionPoints"
+        files:
+          - {label: "LinkedIn", size: "1200x627", path: "/press/img/sponsor-infusionpoints-1200x627.png"}
+          - {label: "X and link previews", size: "1600x900", path: "/press/img/sponsor-infusionpoints-1600x900.png"}
+          - {label: "Square", size: "1080x1080", path: "/press/img/sponsor-infusionpoints-1080x1080.png"}
+          - {label: "Email banner", size: "600x200", path: "/press/img/sponsor-infusionpoints-600x200.png"}
       - title: "Schellman"
         files:
           - {label: "LinkedIn", size: "1200x627", path: "/press/img/sponsor-schellman-1200x627.png"}
