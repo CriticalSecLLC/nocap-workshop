@@ -66,14 +66,14 @@
   org_url: https://infusionpoints.com
   photo: img/aidan-fratcher.jpg
   bio: >-
-    Aidan Fratcher is with Infusion Points. He will lead two sessions at the No-CAP Workshop, one of them with Tanner Bailey.
+    Aidan Fratcher is with Infusion Points. He will co-lead the Day 3 20x session at the No-CAP Workshop with Jason Redding.
 - id: tanner-bailey
   name: Tanner Bailey
   org: Infusion Points
   org_url: https://infusionpoints.com
   photo: img/tanner-bailey.jpg
   bio: >-
-    Tanner Bailey is with Infusion Points. He will co-lead a session at the No-CAP Workshop with Aidan Fratcher.
+    Tanner Bailey is with Infusion Points. He will co-lead the Day 2 VDR Evaluation session at the No-CAP Workshop with Alex Erhardt and Chad Spears.
 - id: jason-shropshire
   name: Jason Shropshire
   org: Infusion Points
@@ -92,3 +92,24 @@
   photo: img/silhouette.svg
   bio: >-
     Ajay Chandhok is CEO of Stratus Cyber, a North Bethesda, MD company founded in 2016. Ajay's team took Stratus GRC-ITSM through the FedRAMP 20x pilot, and it is now FedRAMP 20x Class C Certified. 6 organizations run their programs on Stratus GRC-ITSM; 3 of the 6 build for FedRAMP 20x natively.
+- id: alex-erhardt
+  name: Alex Erhardt
+  org: Infusion Points
+  org_url: https://infusionpoints.com
+  photo: img/silhouette.svg
+  bio: >-
+    Alex Erhardt is with Infusion Points and will co-lead the Day 2 VDR Evaluation session at the No-CAP Workshop with Tanner Bailey and Chad Spears.
+- id: chad-spears
+  name: Chad Spears
+  org: Infusion Points
+  org_url: https://infusionpoints.com
+  photo: img/silhouette.svg
+  bio: >-
+    Chad Spears is with Infusion Points and will co-lead the Day 2 VDR Evaluation session at the No-CAP Workshop with Tanner Bailey and Alex Erhardt.
+- id: jason-redding
+  name: Jason Redding
+  org: Infusion Points
+  org_url: https://infusionpoints.com
+  photo: img/silhouette.svg
+  bio: >-
+    Jason Redding is with Infusion Points and will co-lead the Day 3 20x session at the No-CAP Workshop with Aidan Fratcher.
