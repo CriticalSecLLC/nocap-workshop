@@ -41,7 +41,10 @@
     - Small logo on the opening card of every session
     - Listing on the website, linked to your site
     - Name in the description of every recording
-  sponsors: []
+  sponsors:
+    - name: "InfusionPoints"
+      url: "https://infusionpoints.com/"
+      logo: "images/sponsors/infusionpoints.png"
 - tier: Community
   price: 500
   summary: Back the workshop.
