@@ -1,8 +1,8 @@
 ---
 title: "Vulnerability Scanning on Every Pull Request"
 day: 1
-start: 2027-01-19T11:00:00-08:00
-end: 2027-01-19T12:00:00-08:00
+start: 2027-01-19T10:00:00-08:00
+end: 2027-01-19T11:00:00-08:00
 placeholder: true
 presenter: "Chainguard (lead to be announced)"
 ---
