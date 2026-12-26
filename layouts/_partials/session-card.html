@@ -1,4 +1,4 @@
-{{- /* One session as a card. Context: dict "page" <session page> "full" <bool: show description> "self" <bool: on the session's own page, so the title is not a link>. Used by the track, session and sessions-list layouts. */ -}}
+{{- /* One session as a card. Context: dict "page" <session page> "full" <bool: show description> "self" <bool: on the session's own page, so the title is not a link>. A `host` (unaffiliated) event gets no Add to calendar link: its own page has the calendar files. Used by the track, session and sessions-list layouts. */ -}}
 {{- $p := .page -}}
 {{- $start := $p.Params.start | time.AsTime -}}
 {{- $end := $p.Params.end | time.AsTime -}}
@@ -10,7 +10,7 @@
   <p class="s-when">
     <time datetime="{{ $start.UTC.Format "2006-01-02T15:04:05Z" }}" data-local>{{ $start.UTC.Format "Mon Jan 2, 15:04 UTC" }}</time>
     – <time datetime="{{ $end.UTC.Format "2006-01-02T15:04:05Z" }}" data-local="time">{{ $end.UTC.Format "15:04 UTC" }}</time>
-    · <a href="{{ $p.RelPermalink }}index.ics">Add to calendar</a>
+    {{- if not $p.Params.host }} · <a href="{{ $p.RelPermalink }}index.ics">Add to calendar</a>{{ end }}
   </p>
   <p class="s-meta">{{ partial "session-byline.html" $p }}{{ with $track }} · <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</p>
   {{ if .full }}<div class="prose">{{ $p.Content }}</div>{{ end }}
