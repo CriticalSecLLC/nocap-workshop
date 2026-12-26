@@ -259,6 +259,7 @@ html { scroll-padding-top: 4rem; }
 .proposal-cta { text-align: center; margin: 2rem 0; }
 
 .badge { display: inline-block; margin-left: .4rem; padding: .1rem .45rem; border: 1px solid var(--accent); border-radius: 3px; font-family: var(--mono); font-size: .68rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--accent-ink); vertical-align: middle; }
+.badge-as-written { text-transform: none; letter-spacing: .02em; } /* a session's own `badge` text keeps its casing, e.g. "On FedRAMP.gov" */
 .note.flux { margin-top: .75rem; padding-left: .75rem; border-left: 3px solid var(--accent); color: var(--ink); }
 
 /* Propose page: the three ways to submit, side by side. */
