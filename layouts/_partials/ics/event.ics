@@ -5,7 +5,9 @@
 {{- $desc := "" -}}
 {{- with $p.Params.tagline }}{{ $desc = printf "%s\n\n" . }}{{ end -}}
 {{- with $names }}{{ $desc = printf "%sLed by %s\n\n" $desc (delimit . "; ") }}{{ end -}}
-{{- $desc = printf "%sSession page, with the join link once it is posted: %s" $desc $p.Permalink -}}
+{{- with $p.Params.host }}{{ $desc = printf "%sHosted by %s. Not part of the No-CAP Workshop, and not affiliated with it.\n\n" $desc . }}{{ end -}}
+{{- $link := $p.Params.external | default $p.Permalink -}}
+{{- $desc = printf "%s%s: %s" $desc (cond (ne ($p.Params.external | default "") "") "Event page and join link" "Session page, with the join link once it is posted") $link -}}
 {{- $fmt := "20060102T150405Z" -}}
 {{- partial "ics/line.ics" "BEGIN:VEVENT" -}}
 {{- partial "ics/line.ics" (printf "UID:%s@nocap-workshop.com" $p.File.ContentBaseName) -}}
@@ -14,10 +16,10 @@
 {{- partial "ics/line.ics" (printf "SEQUENCE:%d" $p.Lastmod.Unix) -}}
 {{- partial "ics/line.ics" (printf "DTSTART:%s" (($p.Params.start | time.AsTime).UTC.Format $fmt)) -}}
 {{- partial "ics/line.ics" (printf "DTEND:%s" (($p.Params.end | time.AsTime).UTC.Format $fmt)) -}}
-{{- partial "ics/line.ics" (printf "SUMMARY:%s" (partial "ics/text.ics" (printf "No-CAP Workshop: %s" $p.Title))) -}}
+{{- partial "ics/line.ics" (printf "SUMMARY:%s" (partial "ics/text.ics" (cond (ne ($p.Params.host | default "") "") (printf "%s (unaffiliated)" $p.Title) (printf "No-CAP Workshop: %s" $p.Title)))) -}}
 {{- partial "ics/line.ics" (printf "DESCRIPTION:%s" (partial "ics/text.ics" $desc)) -}}
-{{- partial "ics/line.ics" (printf "LOCATION:%s" (partial "ics/text.ics" (printf "Online: %s" $p.Permalink))) -}}
-{{- partial "ics/line.ics" (printf "URL:%s" $p.Permalink) -}}
+{{- partial "ics/line.ics" (printf "LOCATION:%s" (partial "ics/text.ics" (printf "Online: %s" $link))) -}}
+{{- partial "ics/line.ics" (printf "URL:%s" $link) -}}
 {{- partial "ics/line.ics" (printf "STATUS:%s" (cond (eq $p.Params.placeholder true) "TENTATIVE" "CONFIRMED")) -}}
 {{- partial "ics/line.ics" "TRANSP:OPAQUE" -}}
 {{- partial "ics/line.ics" "END:VEVENT" -}}
