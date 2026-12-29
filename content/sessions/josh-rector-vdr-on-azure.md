@@ -1,12 +1,12 @@
 ---
-title: "Ace of Clouds: VDR Approach and Rollout on Azure"
+title: "PAIN Management: Applying VDR Evaluation in Azure"
 day: 1
 start: 2027-01-20T12:00:00-08:00
 end: 2027-01-20T13:00:00-08:00
 placeholder: true
 leads: [josh-rector]
 ---
-Josh Rector of Ace of Clouds will present Ace of Clouds' approach to VDR and how it can be rolled out on Azure. The title is a working title.
+Josh Rector of Ace of Cloud will show how to apply VDR evaluation in Azure.
 
 **Description:** To come.
 
