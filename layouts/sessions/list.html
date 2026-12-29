@@ -14,9 +14,9 @@
     {{ range hugo.Data.schedule }}
     {{ $day := .day }}
     <section class="day-block">
-      <h3>Day {{ .day }} · {{ .date | time.AsTime | time.Format "Monday, January 2" }} · {{ .theme }}</h3>
+      <h3>Day {{ .day }} · {{ .date | time.AsTime | time.Format "Monday, January 2" }}</h3>
       <ul class="sessions">
-        {{ range where $all "Params.day" $day }}{{ partial "session-row.html" . }}{{ else }}<li class="tba">Sessions announced soon.</li>{{ end }}
+        {{ $prev := "" }}{{ range where $all "Params.day" $day }}{{ partial "session-row.html" (dict "page" . "newslot" (ne (string .Params.start) $prev)) }}{{ $prev = string .Params.start }}{{ else }}<li class="tba">Sessions announced soon.</li>{{ end }}
       </ul>
     </section>
     {{ end }}

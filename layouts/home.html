@@ -74,17 +74,13 @@
         <li class="day">
           <div class="day-head">
             <span class="num" aria-hidden="true">{{ printf "%02d" .day }}</span>
-            <div>
-              <p class="day-date">{{ $date.Format "Monday, January 2, 2006" }}</p>
-              <h3>{{ .theme }}</h3>
-            </div>
+            <h3>{{ $date.Format "Monday, January 2" }}</h3>
           </div>
-          <p class="blurb">{{ .blurb }}</p>
           {{ $day := .day }}
           {{ $todays := sort (where (where site.RegularPages "Section" "sessions") "Params.day" $day) "Params.start" }}
           {{ if $todays }}
           <ul class="sessions">
-            {{ range $todays }}{{ partial "session-row.html" . }}{{ end }}
+            {{ $prev := "" }}{{ range $todays }}{{ partial "session-row.html" (dict "page" . "newslot" (ne (string .Params.start) $prev)) }}{{ $prev = string .Params.start }}{{ end }}
           </ul>
           {{ else }}
           <p class="tba">Sessions announced soon.</p>

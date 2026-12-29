@@ -20,6 +20,6 @@
 {{- partial "ics/line.ics" (printf "DESCRIPTION:%s" (partial "ics/text.ics" $desc)) -}}
 {{- partial "ics/line.ics" (printf "LOCATION:%s" (partial "ics/text.ics" (printf "Online: %s" $link))) -}}
 {{- partial "ics/line.ics" (printf "URL:%s" $link) -}}
-{{- partial "ics/line.ics" (printf "STATUS:%s" (cond (eq $p.Params.placeholder true) "TENTATIVE" "CONFIRMED")) -}}
+{{- partial "ics/line.ics" (printf "STATUS:%s" (cond (or (eq $p.Params.placeholder true) (eq $p.Params.provisional true)) "TENTATIVE" "CONFIRMED")) -}}
 {{- partial "ics/line.ics" "TRANSP:OPAQUE" -}}
 {{- partial "ics/line.ics" "END:VEVENT" -}}
