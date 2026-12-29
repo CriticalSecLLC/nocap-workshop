@@ -2,7 +2,7 @@
 title: Propose a Session
 description: How to propose a session or multi-day track for the No-CAP Workshop, and what happens after you submit.
 ---
-<aside class="callout"><p><strong>Proposals for sessions and multi-day tracks are due {{< proposal-deadline >}}.</strong></p></aside>
+<aside class="callout"><p><strong>Proposals for sessions and multi-day tracks are open until {{< proposal-deadline >}}.</strong></p></aside>
 
 ## Before You Start
 
