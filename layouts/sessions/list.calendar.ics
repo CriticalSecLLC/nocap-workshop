@@ -1,1 +1,3 @@
-{{- partial "ics/calendar.ics" (dict "name" "No-CAP Workshop" "pages" (sort .Pages "Params.start")) -}}
+{{- /* The subscribable schedule. Unaffiliated events (a `host` set) are left out: their own site's calendar files are the ones that follow their changes. */ -}}
+{{- $pages := where .Pages "Params.host" "==" nil -}}
+{{- partial "ics/calendar.ics" (dict "name" "No-CAP Workshop" "pages" (sort $pages "Params.start")) -}}
