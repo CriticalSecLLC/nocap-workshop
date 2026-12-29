@@ -1,8 +1,8 @@
 ---
 title: "Rampart: Fix, Report, Prevent"
 day: 3
-start: 2027-01-21T13:00:00-08:00
-end: 2027-01-21T15:00:00-08:00
+start: 2027-01-22T11:00:00-08:00
+end: 2027-01-22T12:00:00-08:00
 track: rampart
 leads: [george-chamales]
 ---

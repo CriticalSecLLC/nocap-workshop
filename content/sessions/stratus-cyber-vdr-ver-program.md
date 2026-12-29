@@ -1,9 +1,9 @@
 ---
 title: "Stratus Cyber: Operating a VDR/VER Program from Overlooked Details to Autonomous Pen Testing"
 tagline: Tools help make the PAIN, likely exploitability and internet reachability calls. The overlooked details are the processes around them.
-day: 2
-start: 2027-01-20T10:00:00-08:00
-end: 2027-01-20T11:00:00-08:00
+day: 1
+start: 2027-01-20T11:00:00-08:00
+end: 2027-01-20T12:00:00-08:00
 leads: [ajay-chandhok]
 ---
 Every detected vulnerability needs three calls: internet reachability, likely exploitability and potential agency impact. Tools for making those calls get most of the attention. What teams overlook is often the process around them: who approves a rating change, who gets notified, and when a vulnerability should also be handled as a reportable incident.

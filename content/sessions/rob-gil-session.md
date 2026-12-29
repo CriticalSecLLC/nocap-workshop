@@ -1,8 +1,8 @@
 ---
 title: "The Path Forward"
 day: 3
-start: 2027-01-21T13:00:00-08:00
-end: 2027-01-21T14:00:00-08:00
+start: 2027-01-22T13:00:00-08:00
+end: 2027-01-22T14:00:00-08:00
 placeholder: true
 leads: [rob-gil]
 ---

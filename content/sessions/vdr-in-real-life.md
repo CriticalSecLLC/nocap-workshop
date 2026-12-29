@@ -1,7 +1,7 @@
 ---
 title: "VDR in Real Life: From Scanner Disposition to Evidence-Backed Response"
 tagline: Follow a finding through source-code analysis, mitigation, and a reviewed attestation in TSW.
-day: 3
+day: 2
 start: 2027-01-21T12:00:00-08:00
 end: 2027-01-21T13:00:00-08:00
 leads: [matthew-venne]

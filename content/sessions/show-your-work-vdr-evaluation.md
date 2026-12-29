@@ -1,7 +1,7 @@
 ---
 title: "Show Your Work: Building a Defensible VDR Evaluation Method"
 tagline: Turn vulnerability findings into repeatable, explainable decisions about exploitability, internet reachability, and potential agency impact.
-day: 2
+day: 1
 start: 2027-01-20T12:00:00-08:00
 end: 2027-01-20T13:00:00-08:00
 leads: [matthew-venne]

@@ -1,8 +1,8 @@
 ---
 title: "Rampart: Up & Running"
 day: 1
-start: 2027-01-19T13:00:00-08:00
-end: 2027-01-19T15:00:00-08:00
+start: 2027-01-20T11:00:00-08:00
+end: 2027-01-20T12:00:00-08:00
 track: rampart
 leads: [george-chamales]
 ---

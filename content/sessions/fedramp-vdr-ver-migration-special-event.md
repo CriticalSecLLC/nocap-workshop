@@ -2,7 +2,7 @@
 title: "FedRAMP: No-CAP VDR/VER Migration Special Event"
 tagline: "FedRAMP's own event on fedramp.gov, listed here because you don't want to miss it."
 outputs: [html]
-day: 2
+day: 1
 start: 2027-01-20T10:00:00-08:00
 end: 2027-01-20T11:00:00-08:00
 host: FedRAMP

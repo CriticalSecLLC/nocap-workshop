@@ -1,6 +1,6 @@
 ---
 title: "PAIN Score Bingo"
-day: 2
+day: 1
 start: 2027-01-20T14:00:00-08:00
 end: 2027-01-20T15:00:00-08:00
 placeholder: true

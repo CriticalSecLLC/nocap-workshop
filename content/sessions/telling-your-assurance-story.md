@@ -1,9 +1,9 @@
 ---
 title: "Telling Your Assurance Story: Laying the Groundwork for Coherent FedRAMP Reporting"
 tagline: Your reports already tell a story. Know it before your reader does.
-day: 1
-start: 2027-01-19T10:00:00-08:00
-end: 2027-01-19T11:00:00-08:00
+day: 2
+start: 2027-01-21T10:00:00-08:00
+end: 2027-01-21T11:00:00-08:00
 leads: [sam-aydlette]
 ---
 Your Federal customers are looking for assurance. What breaks it is data that argues with itself: an incident that names a CVE no vulnerability record mentions, or a transformative change in the quarterly report that no notification explains. That's the biggest red flag there is: nobody can make a risk-based decision on a story that doesn't hold together. And FedRAMP's JSON schemas won't hold it together for you. The only field all six share is a link back to the package overview. The vulnerability record has no field for a CVE or an affected asset. A significant change notification has no identifier of its own. The quarterly report summarizes changes as free text and lists incidents without their tracking identifiers. Every join that makes it coherent is yours to build, before your first report goes out.
