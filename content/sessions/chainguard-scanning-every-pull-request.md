@@ -3,6 +3,7 @@ title: "Vulnerability Scanning on Every Pull Request"
 day: 3
 start: 2027-01-22T10:00:00-08:00
 end: 2027-01-22T11:00:00-08:00
+track: chainguard
 leads: [erika-heidi]
 presenter: "Erika Heidi, Chainguard"
 provisional: true

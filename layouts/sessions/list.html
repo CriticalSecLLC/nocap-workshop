@@ -22,7 +22,7 @@
     {{ end }}
 
     <h2 class="track-sessions">Tracks</h2>
-    <p class="note">A track is a set of sessions from one team, run across the three days.</p>
+    <p class="note">A track is a set of sessions from one team, run across the workshop.</p>
     <div class="session-list">
       {{ range (site.GetPage "/tracks").Pages }}
       {{ $slug := .File.ContentBaseName }}

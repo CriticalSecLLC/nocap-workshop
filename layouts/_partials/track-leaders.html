@@ -1,6 +1,11 @@
-{{- /* Context: a track page. Prints "Led by ..." for everyone leading any session in the track, in session order, de-duplicated. */ -}}
+{{- /* Context: a track page. Prints "Led by ..." for everyone leading any session in the track, in session order, de-duplicated. A track whose leads have no entry in data/leads.yaml yet lists its sessions' `presenter` text instead, as session bylines do. */ -}}
 {{- $ids := slice -}}
 {{- range sort (where site.RegularPages "Params.track" .File.ContentBaseName) "Params.start" -}}
   {{- range partial "lead-ids.html" .Params.leads }}{{ $ids = $ids | append . }}{{ end -}}
 {{- end -}}
-{{- partial "session-people.html" ($ids | uniq) -}}
+{{- $presenters := slice -}}
+{{- range sort (where site.RegularPages "Params.track" .File.ContentBaseName) "Params.start" -}}
+  {{- with .Params.presenter }}{{ $presenters = $presenters | append . }}{{ end -}}
+{{- end -}}
+{{- $people := partial "session-people.html" ($ids | uniq) -}}
+{{- if $people }}{{ $people }}{{ else }}{{ with $presenters }}Led by {{ delimit (. | uniq) "; " }}{{ end }}{{ end -}}
