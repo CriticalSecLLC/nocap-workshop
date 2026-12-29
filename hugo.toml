@@ -7,7 +7,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
   # Site-wide status bar, pinned to the top of every page, with the announcement signup beside it. Delete the line to remove it.
-  banner = "**News:** Chainguard, Okta, InfusionPoints, Schellman, REM5 and Stratus Cyber back the No-CAP Workshop. [Read the announcement](/news/december-release/)"
+  banner = "**News:** Workshop now runs Jan 20–⁠22, starting right after the [FedRAMP PMO's No-CAP Special Event](/sessions/fedramp-vdr-ver-migration-special-event/). Join the [Slack Community](https://join.slack.com/t/nocapcommunity/shared_invite/zt-4mc5pygg4-mDoSRMY9zfM~REw10Tw2dA) and [email list](/#updates)."
   description = "Three free days of practitioner-led sessions on meeting FedRAMP's VDR rules before the March 7, 2027 deadline."
   org = "https://criticalsec.com"
   repo = "https://github.com/criticalsecllc/nocap-workshop"
