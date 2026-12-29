@@ -113,3 +113,10 @@
   photo: img/silhouette.svg
   bio: >-
     Jason Redding is with InfusionPoints and will co-lead the Day 3 20x session at the No-CAP Workshop with Aidan Fratcher.
+- id: ryan-huynh
+  name: Ryan Huynh
+  org: Independent
+  org_url: https://www.linkedin.com/in/ryan-huynh-b788373/
+  photo: img/silhouette.svg
+  bio: >-
+    Ryan Huynh has spent nearly two decades building and shipping software, starting in QA and test automation at Verdasys and Unidesk. Over ten years at Cisco he went from senior QA lead to technical leader to engineering manager. He then became Director of DevOps at Orca Security, whose cloud security platform earned FedRAMP Moderate authorization during his tenure, and most recently was an engineering manager at Tines.
