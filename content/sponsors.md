@@ -47,10 +47,8 @@ Leads, session content, and scope are chosen independently of sponsors. Sessions
 - Commit by email confirmation or by signing the [sponsorship agreement](/nocap-sponsorship-agreement.pdf) ([Word version](/nocap-sponsorship-agreement.docx)). CriticalSec LLC invoices at commitment, net 30, and payment is due in full by January 8, 2027.
 - Sponsors may withdraw for a full refund until January 8, 2027. If the event is cancelled, sponsors receive a refund or a credit. If it is postponed or moved, the sponsorship continues for the new dates, or sponsors may take a refund if the new dates are more than six months later. Otherwise payments are non-refundable.
 
-## Become a Sponsor
+## Sponsorship Is Closed
 
-Write to us and we will confirm the tier, the date for your logo, and the invoice details.
-
-[Become a sponsor →](mailto:sponsorship@nocap-workshop.com?subject=Sponsoring%20No-CAP%20Workshop)
+Sponsorship for the January 2027 workshop is closed. Thank you to every sponsor who made it free for everyone.
 
 The [one-page sponsor summary (PDF)](/nocap-sponsor-summary.pdf) covers the tiers, benefits, and dates on this page. The [sponsorship agreement (PDF)](/nocap-sponsorship-agreement.pdf), also available as a [Word file](/nocap-sponsorship-agreement.docx), is the contract a sponsor signs, with the full terms and the benefits for each tier.
