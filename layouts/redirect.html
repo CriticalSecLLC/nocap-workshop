@@ -1,0 +1,15 @@
+{{- /* Forwards a short, stable address (e.g. /slack/) to a link that changes, kept in hugo.toml (`slack`). Static hosting has no server redirects, so this is a meta refresh with a plain link for anyone it doesn't move. */ -}}
+{{- $to := site.Params.slack -}}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ .Title }}</title>
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="refresh" content="0; url={{ $to }}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<p>Taking you to the No-CAP Community Slack. If nothing happens, <a href="{{ $to }}">join here</a>.</p>
+</body>
+</html>
