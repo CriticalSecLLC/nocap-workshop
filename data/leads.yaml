@@ -66,14 +66,14 @@
   org_url: https://infusionpoints.com
   photo: img/aidan-fratcher.jpg
   bio: >-
-    Aidan Fratcher is with InfusionPoints. He will co-lead the Day 3 20x session at the No-CAP Workshop with Jason Redding.
+    Aidan Fratcher is with InfusionPoints. He will co-lead the FedRAMP 20x session at the No-CAP Workshop with Jason Redding.
 - id: tanner-bailey
   name: Tanner Bailey
   org: InfusionPoints
   org_url: https://infusionpoints.com
   photo: img/tanner-bailey.jpg
   bio: >-
-    Tanner Bailey is with InfusionPoints. He will co-lead the Day 2 VDR Evaluation session at the No-CAP Workshop with Alex Erhardt and Chad Spears.
+    Tanner Bailey is with InfusionPoints. He will co-lead the VER/VDR session at the No-CAP Workshop with Alex Erhardt and Chad Spears.
 - id: jason-shropshire
   name: Jason Shropshire
   org: InfusionPoints
@@ -98,21 +98,21 @@
   org_url: https://infusionpoints.com
   photo: img/silhouette.svg
   bio: >-
-    Alex Erhardt is with InfusionPoints and will co-lead the Day 2 VDR Evaluation session at the No-CAP Workshop with Tanner Bailey and Chad Spears.
+    Alex Erhardt is with InfusionPoints and will co-lead the VER/VDR session at the No-CAP Workshop with Tanner Bailey and Chad Spears.
 - id: chad-spears
   name: Chad Spears
   org: InfusionPoints
   org_url: https://infusionpoints.com
   photo: img/silhouette.svg
   bio: >-
-    Chad Spears is with InfusionPoints and will co-lead the Day 2 VDR Evaluation session at the No-CAP Workshop with Tanner Bailey and Alex Erhardt.
+    Chad Spears is with InfusionPoints and will co-lead the VER/VDR session at the No-CAP Workshop with Tanner Bailey and Alex Erhardt.
 - id: jason-redding
   name: Jason Redding
   org: InfusionPoints
   org_url: https://infusionpoints.com
   photo: img/silhouette.svg
   bio: >-
-    Jason Redding is with InfusionPoints and will co-lead the Day 3 20x session at the No-CAP Workshop with Aidan Fratcher.
+    Jason Redding is with InfusionPoints and will co-lead the FedRAMP 20x session at the No-CAP Workshop with Aidan Fratcher.
 - id: ryan-huynh
   name: Ryan Huynh
   org: Independent
