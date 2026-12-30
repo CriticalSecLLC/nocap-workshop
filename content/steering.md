@@ -56,7 +56,7 @@ A session or track is approved when it is:
 
 - Led by practitioners who have done the work they describe.
 - Concrete and demonstrable: the tooling, the tradeoffs, the numbers, and real examples.
-- Relevant to VDR: it helps teams meet FedRAMP's VDR requirements and fits the workshop's three days.
+- Relevant to VDR: it helps teams meet FedRAMP's VDR requirements and fits one of the workshop's three stages of work.
 - Focused on the work. Showing a product doing the work is welcome, and it is how teams come to understand the value of what is being demonstrated.
 - Accurate and fair, including where it involves competing approaches.
 - Safe to present: it uses sanitized or synthetic data and keeps non-public vulnerabilities and non-public government information confidential.

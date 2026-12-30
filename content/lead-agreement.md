@@ -14,7 +14,7 @@ A lead is anyone approved by the Steering Committee to lead a session or a multi
 
 Propose by the [form, by email, or by pull request](/propose/). The form lets you edit your proposal until the deadline. Whichever you use, we need:
 
-- The title and a short description of the session, and which day or theme it fits (Data Collection, VDR Evaluation, or Remediation and Reporting), or the outline of a multi-day track.
+- The title and a short description of the session, and which stage of the work it fits (Data Collection, VDR Evaluation, or Remediation and Reporting), or the outline of a multi-day track.
 - Who will lead it, with a short bio and each lead's affiliation.
 - What attendees will do or leave with, and any prerequisites.
 - Your preferred time of day and session length, and any tools or data you will use.
@@ -31,7 +31,7 @@ The committee evaluates every proposal against the same criteria, whoever propos
 
 1. **First-hand practitioner experience.** The people leading have done the work they describe and can answer hard questions about it. A strong proposal says what they built, ran, fixed, or reported, and in what kind of environment.
 2. **Concrete and demonstrable.** The session shows the work: the tooling, the tradeoffs, the numbers, and real examples. A strong proposal says what attendees will see done, whether that is a configuration, a query, a report, a workflow, or a decision, and why each choice was made.
-3. **Relevant to VDR.** It helps teams meet FedRAMP's VDR requirements and fits the workshop's three days, or the track explains how it covers all three. A strong proposal names the part of the work it supports.
+3. **Relevant to VDR.** It helps teams meet FedRAMP's VDR requirements and fits one of the workshop's three stages of work, or the track explains how it covers them. A strong proposal names the part of the work it supports.
 4. **Focused on the work.** Showing a product doing the work is welcome, and it is how teams come to understand the value of what you are demonstrating. A strong proposal is honest about limits, fair to alternative approaches, and useful to someone whatever tools they use. It keeps its attention on technique and shares links for anyone who wants to learn more.
 5. **Accurate and honest.** Claims can be checked. The session sets realistic expectations for what a technique achieves, describes FedRAMP's requirements as they are written, and stays independent of FedRAMP and any agency.
 6. **Safe to present.** It uses sanitized or synthetic data, and it keeps non-public vulnerabilities in anyone's environment and non-public government information confidential.
@@ -41,7 +41,7 @@ The committee evaluates every proposal against the same criteria, whoever propos
 - **A clear outcome for attendees.** People leave with something: a working configuration, a template, a metric, a report, a decision. For a multi-day track, each day has its own outcome.
 - **Useful to teams at different stages.** Teams under a Corrective Action Plan, teams not under one, and teams in good shape can all take something away, and prerequisites are stated plainly.
 - **Interaction.** Attendees can follow along, ask questions, and try things, within the format.
-- **Fit with the schedule.** The mix of sessions covers all three days and avoids duplicating what is already approved.
+- **Fit with the schedule.** The mix of sessions covers all three stages of work and avoids duplicating what is already approved.
 - **Readiness.** The leads are prepared, the materials exist or have a plan, and the session fits its slot.
 
 ### Multi-Day Tracks
