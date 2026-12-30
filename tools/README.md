@@ -52,3 +52,18 @@ availability in it are typed in, not read from `data/sponsors.yaml`, so update b
 ## Sponsorship agreement
 
 `tools/agreement/` builds the blank Sponsorship Agreement PDF and Word file in `static/` from one JSON source, with a version stamped in each. See `tools/agreement/README.md`.
+
+## After a date or sponsor change: rebuild the images on a Mac
+
+The press images, the link-preview image and the sponsor summary PDF all have the dates baked in, and use Mac system fonts
+(Iowan Old Style, SF Mono), so build them on a Mac. From the repo root:
+
+```
+C="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+python3 tools/press/build.py
+"$C" --headless=new --hide-scrollbars --force-device-scale-factor=1 --window-size=1200,630 --screenshot=static/og.png tools/og.html
+"$C" --headless --no-pdf-header-footer --print-to-pdf=static/nocap-sponsor-summary.pdf tools/sponsor-summary.html
+```
+
+`tools/press/build.py` also takes `CHROME=<path>` and `CHROME_ARGS=<flags>` to run elsewhere, but other systems substitute
+fonts, so the images won't match the site.

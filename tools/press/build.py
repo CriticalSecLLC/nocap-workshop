@@ -12,10 +12,10 @@ import html, os, re, shutil, subprocess, sys, tempfile
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT = os.path.join(ROOT, "static", "press", "img")
-CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+CHROME = os.environ.get("CHROME", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
 SIZES = [("social", "LinkedIn", 1200, 627), ("wide", "X and link previews", 1600, 900),
          ("square", "Square", 1080, 1080), ("banner", "Email banner", 600, 200)]
-DATE = "January 19–21, 2027"
+DATE = "January 20–22, 2027"
 
 
 def slug(s):
@@ -107,7 +107,7 @@ def page(kind, size, tag=None, sponsor=None, rollup=None):
                         else '<span class="nm">%s</span>' % html.escape(s["name"]) for s in rollup)
         sp = '<div class="sp"><span class="lbl">Made possible by</span>%s</div>' % items
     body = ('<div class="card"><div class="mark">No<i></i>CAP Workshop</div>%s%s'
-            '<div class="foot%s"><span class="d">Jan 19–21, 2027 · Online · Free</span><span class="u">nocap-workshop.com</span></div></div>'
+            '<div class="foot%s"><span class="d">Jan 20–22, 2027 · Online · Free</span><span class="u">nocap-workshop.com</span></div></div>'
             ) % (mid, sp, " row" if banner else "")
     fit = ("<script>for(const e of document.querySelectorAll('[data-fit]')){const m=e.closest('.mid');"
            "let s=parseFloat(getComputedStyle(e).fontSize);"
@@ -118,7 +118,7 @@ def page(kind, size, tag=None, sponsor=None, rollup=None):
 def shoot(htmlsrc, dest, W, H, tmp):
     f = os.path.join(tmp, "p.html")
     open(f, "w", encoding="utf-8").write(htmlsrc)
-    subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
+    subprocess.run([CHROME, *os.environ.get("CHROME_ARGS", "").split(), "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
                     "--window-size=%d,%d" % (W, H), "--screenshot=" + dest, "file://" + f],
                    check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
