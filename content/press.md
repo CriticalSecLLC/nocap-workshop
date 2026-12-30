@@ -1,6 +1,6 @@
 ---
 title: Press Kit
-description: Facts, copy, taglines, and images for promoting the No-CAP Workshop, January 19–21, 2027.
+description: Facts, copy, taglines, and images for promoting the No-CAP Workshop, January 20–22, 2027.
 noindex: true
 sitemap:
   disable: true
@@ -10,10 +10,10 @@ sitemap:
 | | |
 |---|---|
 | **Event** | No-CAP Workshop |
-| **Dates** | January 19–21, 2027 |
+| **Dates** | January 20–22, 2027 |
 | **Format** | Online, nationwide, hands-on, practitioner-led |
 | **Cost** | Free. No registration. |
-| **Days** | Day 1: Data Collection. Day 2: VDR Evaluation. Day 3: Remediation and Reporting. |
+| **Topics** | Data Collection, VDR Evaluation, and Remediation and Reporting. |
 | **Recordings** | Every session is recorded and posted, with transcripts. |
 | **Website** | [nocap-workshop.com](https://nocap-workshop.com) |
 | **Run by** | CriticalSec LLC, with an independent Steering Committee |
@@ -25,7 +25,7 @@ sitemap:
 
 **Short.** The No-CAP Workshop is three free, online days of hands-on sessions for teams meeting FedRAMP's VDR requirements. Practitioners who have done the work share what is working right now. Every session is recorded and posted for everyone.
 
-**Medium.** FedRAMP's VDR requirements become mandatory on December 7, 2026, and offerings that miss the mark risk a Corrective Action Plan (a CAP). The No-CAP Workshop is three days of free, online, practitioner-led sessions, January 19–21, 2027, to help teams stay out of a CAP or get out of one. Day 1 covers Data Collection, Day 2 VDR Evaluation, and Day 3 Remediation and Reporting. Nobody registers. Every session is recorded and posted afterward, because at the end of the day it's our government we're all protecting.
+**Medium.** FedRAMP's VDR requirements become mandatory on December 7, 2026, and offerings that miss the mark risk a Corrective Action Plan (a CAP). The No-CAP Workshop is three days of free, online, practitioner-led sessions, January 20–22, 2027, to help teams stay out of a CAP or get out of one. Day 1 covers Data Collection, Day 2 VDR Evaluation, and Day 3 Remediation and Reporting. Nobody registers. Every session is recorded and posted afterward, because at the end of the day it's our government we're all protecting.
 
 **Why "No-CAP"?** A CAP is a Corrective Action Plan, the status a Cloud Service Provider lands in if it misses the VDR deadline. This workshop is about staying out of a CAP, or getting out if you're already in.
 
@@ -46,19 +46,19 @@ Use any of these. Each one is also a headline in the images below.
 
 ### Announce the Workshop
 
-> Free, online, and run by practitioners: the No-CAP Workshop is January 19–21, 2027. Three days on meeting FedRAMP's VDR requirements, from data collection to evaluation to remediation and reporting. No registration. Everything recorded. nocap-workshop.com
+> Free, online, and run by practitioners: the No-CAP Workshop is January 20–22, 2027. Three days on meeting FedRAMP's VDR requirements, from data collection to evaluation to remediation and reporting. No registration. Everything recorded. nocap-workshop.com
 
 ### I'm Leading a Session
 
-> I'm leading a session at the No-CAP Workshop, January 19–21, 2027: [session title]. Free, online, no registration, and recorded. nocap-workshop.com
+> I'm leading a session at the No-CAP Workshop, January 20–22, 2027: [session title]. Free, online, no registration, and recorded. nocap-workshop.com
 
 ### We're a Sponsor
 
-> We're proud to sponsor the No-CAP Workshop, three free days of practitioner-led sessions on FedRAMP's VDR requirements, January 19–21, 2027. nocap-workshop.com
+> We're proud to sponsor the No-CAP Workshop, three free days of practitioner-led sessions on FedRAMP's VDR requirements, January 20–22, 2027. nocap-workshop.com
 
 ### For Newsletters and Community Groups
 
-> The No-CAP Workshop, January 19–21, 2027, is a free, online event for teams meeting FedRAMP's VDR requirements. Practitioners share what is working, sessions are recorded for everyone, and nobody has to register. Details at nocap-workshop.com.
+> The No-CAP Workshop, January 20–22, 2027, is a free, online event for teams meeting FedRAMP's VDR requirements. Practitioners share what is working, sessions are recorded for everyone, and nobody has to register. Details at nocap-workshop.com.
 
 ### Email Subject Lines
 

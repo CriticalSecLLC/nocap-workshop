@@ -1,13 +1,15 @@
 ---
 title: Companies Across the FedRAMP Ecosystem Unite Against AI-Driven Attacks as New Vulnerability Rules Take Effect
-description: Chainguard, Okta, InfusionPoints, Schellman, REM5 and Stratus Cyber back the No-CAP Workshop, three free days of practitioner-led sessions on FedRAMP's new vulnerability rules, January 19–21, 2027.
+description: Chainguard, Okta, InfusionPoints, Schellman, REM5 and Stratus Cyber back the No-CAP Workshop, three free days of practitioner-led sessions on FedRAMP's new vulnerability rules, January 20–22, 2027.
 date: 2026-12-04T17:00:00-05:00
 url: /news/december-release/
 aliases: [/news/no-cap-workshop-launch/]
 ---
-*Chainguard, Okta, InfusionPoints, Schellman, REM5 and Stratus Cyber back the No-CAP Workshop: three days of in-depth, practitioner-led sessions - made freely available for the benefit of all, January 19–21, 2027*
+*Chainguard, Okta, InfusionPoints, Schellman, REM5 and Stratus Cyber back the No-CAP Workshop: three days of in-depth, practitioner-led sessions - made freely available for the benefit of all, January 20–22, 2027*
 
-**WASHINGTON, December 4, 2026.** FedRAMP's new vulnerability detection and response rules take effect on December 7. In response, companies from across the FedRAMP ecosystem have come together to back a set of technical, practitioner-led workshops to secure the more than 550 FedRAMP Certified cloud services on the FedRAMP Marketplace. The No-CAP Workshop runs online January 19–21, 2027. It is free and open to the nationwide FedRAMP community.
+*Updated December 29, 2026: the workshop now runs January 20–22, 2027, starting right after the FedRAMP PMO's [No-CAP Special Event](/sessions/fedramp-vdr-ver-migration-special-event/).*
+
+**WASHINGTON, December 4, 2026.** FedRAMP's new vulnerability detection and response rules take effect on December 7. In response, companies from across the FedRAMP ecosystem have come together to back a set of technical, practitioner-led workshops to secure the more than 550 FedRAMP Certified cloud services on the FedRAMP Marketplace. The No-CAP Workshop runs online January 20–22, 2027. It is free and open to the nationwide FedRAMP community.
 
 The full schedule is at [nocap-workshop.com/sessions](/sessions/).
 
@@ -29,9 +31,9 @@ Staying out of a CAP is where the No-CAP Workshop gets its name.
 
 The workshop is built around the complex work of addressing security vulnerabilities:
 
-- **Day 1: Data Collection.** Building a real-time inventory of systems and vulnerabilities
-- **Day 2: VDR Evaluation.** Applying the algorithms that decide which vulnerabilities matter most
-- **Day 3: Remediation and Reporting.** Fixing what matters most, first and proving it to agencies and auditors
+- **Data Collection.** Building a real-time inventory of systems and vulnerabilities
+- **VDR Evaluation.** Applying the algorithms that decide which vulnerabilities matter most
+- **Remediation and Reporting.** Fixing what matters most, first and proving it to agencies and auditors
 
 Sessions are led by practitioners who are respected members of the FedRAMP community: the people responsible for implementing these requirements at scale across mission-critical products and services. They bring solutions they have tested and proven in the field.
 
@@ -45,7 +47,7 @@ The workshop is supported by Founding Sponsor Chainguard, Gold Sponsor Okta, Sil
 
 The No-CAP Workshop is independent. It is not affiliated with, sponsored by or endorsed by FedRAMP, GSA or any government agency.
 
-**About the No-CAP Workshop.** The No-CAP Workshop is three free, online days of practitioner-led sessions on meeting FedRAMP's VDR requirements, January 19–21, 2027. CriticalSec runs it, and an independent Steering Committee of practitioners guides it. Every session is recorded and published for anyone to use. [nocap-workshop.com](/)
+**About the No-CAP Workshop.** The No-CAP Workshop is three free, online days of practitioner-led sessions on meeting FedRAMP's VDR requirements, January 20–22, 2027. CriticalSec runs it, and an independent Steering Committee of practitioners guides it. Every session is recorded and published for anyone to use. [nocap-workshop.com](/)
 
 **Media Contact.** George Chamales, [press@nocap-workshop.com](mailto:press@nocap-workshop.com)
 

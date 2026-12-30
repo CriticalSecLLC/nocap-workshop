@@ -1,7 +1,7 @@
 ---
 title: No-CAP Workshop
 headline: Compete on features. Collaborate on security.
-eyebrow: Nationwide Workshop · January 19–21, 2027
+eyebrow: Nationwide Workshop · January 20–22, 2027
 lede: The No-CAP Workshop is three days of hands-on, practitioner-led sessions to support teams dealing with FedRAMP's VDR requirements. The people who have successfully met these challenges will share the strategies and tactics they are using right now, because at the end of the day it's our government that we're all protecting.
 
 name_note: >-
@@ -15,8 +15,8 @@ teaser_cta: Book a private session →
 workshop_heading: No-CAP Nationwide Workshop
 workshop: >-
   One workshop, held online across the country and run by practitioners. We meet teams where they are
-  to build and implement the capabilities you need to defend your systems. Each day takes
-  one stage of the work, from Data Collection to VDR Evaluation to Remediation and Reporting.
+  to build and implement the capabilities you need to defend your systems. Sessions cover
+  every stage of the work, from Data Collection to VDR Evaluation to Remediation and Reporting.
   Multi-day tracks follow a single vendor / strategy / system from start to finish, hands-on-keyboard,
   with deliverable results.
 

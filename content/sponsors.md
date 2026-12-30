@@ -1,6 +1,6 @@
 ---
 title: Sponsor the Nationwide Workshop
-description: Sponsorship tiers, benefits, and terms for the No-CAP Workshop, January 19–21, 2027.
+description: Sponsorship tiers, benefits, and terms for the No-CAP Workshop, January 20–22, 2027.
 layout: sponsors
 ---
 The No-CAP Workshop is three days of free, hands-on, practitioner-led sessions for teams meeting FedRAMP's VDR requirements. Sponsors are why it is free for everyone, and why every session stays online afterward.
