@@ -1,5 +1,5 @@
 ---
-title: "Rampart: Fix, Report, Prevent"
+title: "Rampart Day 3: Open Source, End-to-End VDR"
 day: 3
 start: 2027-01-22T11:00:00-08:00
 end: 2027-01-22T12:00:00-08:00

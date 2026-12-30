@@ -1,5 +1,5 @@
 ---
-title: "Rampart: Pick Your Algorithm(s)"
+title: "Rampart Day 2: Open Source, End-to-End VDR"
 tagline: Calculating Internet-reachability, likely exploitability, and the Potential Agency Impact N Rating
 day: 2
 start: 2027-01-21T13:00:00-08:00
